@@ -27,6 +27,4 @@ Capturing a Sign:
     Hold the sign steady for ~1 second
     The constructed sentence appears in the Sentence box
 
-download the models from here: https://drive.google.com/file/d/1EJsidqC8I787_s6YNeHZilwGhl5SOtQ4/view?usp=sharing
-
-copy and paste them to the models folder
+unzip the models.zip and make sure the models are in root/models
